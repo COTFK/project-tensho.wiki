@@ -63,5 +63,6 @@ Actions should send messages to the `ocgcore` coroutine; UI should wait for upda
 ## Definition of Done
 1. The application starts a YGO simulation with a fully shuffled deck, and 5 cards drawn.
 1. The player can successfully perform all the combos in the [Fire King guide](https://fire-king.arqalite.org/)
-1. The UI state is always appropriately mirrored and in sync with `ocgcore` state.
+1. The UI state is always appropriately accumulated from `ocgcore` messages.
+1. The player cannot perform illegal moves that `ocgcore` does not allow.
 1. The codebase compiles and runs on Firefox (WASM), Fedora 43 (x86_64) and Android 16 (aarch64).
